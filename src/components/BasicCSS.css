@@ -1,0 +1,22 @@
+.basic-css-card {
+    border: 1px solid #3b82f6; /* blue border */
+    background-color: #fff;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+  
+  .basic-css-title {
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  
+  .basic-css-button {
+    background-color: #3b82f6;
+    color: white;
+    border: none;
+    padding: 4px 8px;
+    margin-bottom: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 4px;
+  }
